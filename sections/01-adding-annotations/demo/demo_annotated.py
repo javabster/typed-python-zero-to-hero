@@ -49,7 +49,7 @@ class Cart:
 
 
 if __name__ == "__main__":
-    print(greet("PyLadies"))
+    print(greet("Hello Pythonistas!"))
     print(average([1, 2, 3, 4, 5]))
     print(word_counts("hello world hello"))
 
