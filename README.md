@@ -1,6 +1,6 @@
 # Typed Python: from Zero to Hero
 
-**PyCon AU 2026 Workshop**
+**Pyrefly 2026 Workshop**
 
 A hands-on tutorial for adopting type annotations in Python. We'll walk from the basics of annotating an untyped codebase all the way through advanced typing features, resolving type errors, and setting up a typechecker (using [Pyrefly](https://pyrefly.org)) in a dummy project. Feel free to work through these exercises at your own pace, ask questions and work with others if you wish. If you'd like help getting Pyrefly set up in your own project, just ask a member of the Pyrefly team to help you!
 
@@ -14,7 +14,7 @@ A hands-on tutorial for adopting type annotations in Python. We'll walk from the
 | 12:05–12:15   | **Section 1**: Adding Annotations    | Basic types, functions, classes, containers, callables            |
 | 12:30–12:40   | **Section 2**: Advanced Typing       | Generics, unions, protocols, literals, overloads, ParamSpec       |
 | 13:00–13:10   | **Section 3**: Dealing With Errors   | Running pyrefly, reading errors, variance, refactoring to fix them |
-| 13:30–13:40   | **Section 4**: Setting Up Pyrefly    | Install, configure, run in CI                                     |
+| 13:30–13:40   | **Section 4 (Take Home)**: Setting Up Pyrefly    | Install, configure, run in CI                                     |
 
 Each section includes a ~10 min demo followed by ~20 min of hands-on exercises. You're free to work at your own pace or tackle the exercises in any order you prefer
 
