@@ -1,6 +1,6 @@
 # Typed Python: from Zero to Hero
 
-**Pyrefly 2026 Workshop**
+**Pyrefly Workshop**
 
 A hands-on tutorial for adopting type annotations in Python. We'll walk from the basics of annotating an untyped codebase all the way through advanced typing features, resolving type errors, and setting up a typechecker (using [Pyrefly](https://pyrefly.org)) in a dummy project. Feel free to work through these exercises at your own pace, ask questions and work with others if you wish. If you'd like help getting Pyrefly set up in your own project, just ask a member of the Pyrefly team to help you!
 
